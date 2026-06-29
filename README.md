@@ -173,20 +173,6 @@ flutter run -t lib/main_admin.dart
 
 ---
 
-# 📱 Screenshots
-
-> Replace these placeholders with your project screenshots.
-
-| Student Dashboard | Driver Dashboard |
-| ----------------- | ---------------- |
-| Screenshot Here   | Screenshot Here  |
-
-| Admin Dashboard | Live Bus Tracking |
-| --------------- | ----------------- |
-| Screenshot Here | Screenshot Here   |
-
----
-
 # 🚧 Current Limitations
 
 * Test Google Maps API Key
